@@ -2,4 +2,4 @@ Product manager. I spent five and a half years building hiring products in Beiji
 
 The repositories below are from that MSc. Each README leads with the results, including the ones I didn't expect.
 
-[LinkedIn](https://www.linkedin.com/in/faye-niu) or [effienue@gmail.com](mailto:effienue@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/faye-niu) or [yifei.niu.cn@gmail.com](mailto:yifei.niu.cn@gmail.com)
